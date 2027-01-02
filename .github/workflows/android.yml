@@ -17,10 +17,11 @@ jobs:
           java-version: '17'
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.9'
+          gradle-version: '8.11.1'
+      - run: sdkmanager "platforms;android-36"
       - run: gradle :app:bundleRelease --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          name: CLICK-V08-UNSIGNED-AAB
+          name: CLICK-V09-UNSIGNED-AAB
           path: app/build/outputs/bundle/release/app-release.aab
           if-no-files-found: error
