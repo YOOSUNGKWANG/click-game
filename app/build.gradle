@@ -1,13 +1,13 @@
-plugins { id 'com.android.application' version '8.7.3' }
+plugins { id 'com.android.application' version '8.9.2' }
 android {
     namespace 'com.clickgame.tactile'
-    compileSdk 35
+    compileSdk 36
     defaultConfig {
         applicationId 'com.clickgame.tactile'
         minSdk 24
-        targetSdk 35
-        versionCode 2
-        versionName '0.8'
+        targetSdk 36
+        versionCode 3
+        versionName '0.9'
     }
 }
 
