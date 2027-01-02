@@ -1,4 +1,4 @@
-name: Build CLICK Test APK
+name: Build CLICK Test App Bundle
 on:
   push:
     branches: [v0.8-test-ads]
@@ -18,9 +18,9 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - run: gradle :app:assembleDebug --no-daemon
+      - run: gradle :app:bundleRelease --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          name: CLICK-V08-TEST-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: CLICK-V08-UNSIGNED-AAB
+          path: app/build/outputs/bundle/release/app-release.aab
           if-no-files-found: error
